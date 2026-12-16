@@ -9,6 +9,7 @@ The study is based on astrometric data collected between **2003 and 2021** by th
 
 ## 📋 Table of Contents
 - [Orbital Parameters](#-orbital-parameters)
+- [Requirements and Installation](#-Requirements-and-Installation)
 - [Canonical Units](#-canonical-units)
 - [Project Structure](#-project-structure)
 - [Notebook Workflow](#-notebook-workflow)
