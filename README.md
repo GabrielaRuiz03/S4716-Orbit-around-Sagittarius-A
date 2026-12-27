@@ -65,7 +65,8 @@ Make sure you have Python 3.8+ installed along with the required libraries.
 └── README.md            -- Project overview and documentation
 
 ## 📑 Notebook Workflow
-1. Data Loading and Conversion: Importing astronomical coordinates in Right Ascension ($\text{RA}$) and Declination ($\text{Dec}$) measured in arcseconds, then converting them to canonical units and parsecs.
-2. Unit Definition: Converting variables to Galactic Center scale units ($G=1$).
-3. Initial Visualization: Plotting observational data points along with their associated uncertainties.
-4. Orbit Fitting: Using numerical methods to fit the orbital ellipse to the observed positions.
+1. Unit Definition: Converting variables to Galactic Center scale units ($G=1$).
+2. Data Loading and Conversion: Importing astronomical coordinates in Right Ascension ($\text{RA}$) and Declination ($\text{Dec}$) measured in arcseconds, then converting them to canonical units and parsecs.
+3. Peißker et al. (2022) Orbital Elements: finding and visualizing the orbit given by Peißker et al. (2022).
+4. Initial Visualization: Plotting observational data points along with their associated uncertainties.
+5. Orbit Fitting: Using numerical methods to fit the orbital ellipse to the observed positions.
